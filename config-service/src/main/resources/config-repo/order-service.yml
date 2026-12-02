@@ -28,7 +28,7 @@ management:
     endpoints:
         web:
             exposure:
-                include: health, info, prometheus
+                include: health, info, metrics, prometheus
         metrics:
             tags:
                 application: ${spring.application.name}
@@ -37,5 +37,7 @@ management:
             metrics:
                 export:
                     enabled: true
+        health:
+            show-details: always
 
 
